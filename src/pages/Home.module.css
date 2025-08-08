@@ -1,0 +1,111 @@
+.container {
+  max-width: 1000px;
+  margin: 60px auto 20px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+  border-radius: 20px;
+  color: #000000;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #81d4fa;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.empty {
+  text-align: center;
+  font-style: italic;
+  color: rgba(224, 247, 250, 0.6);
+  margin-top: 20px;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 4px 30px rgba(31, 38, 135, 0.05);
+  color: #e0e7f3;
+  font-size: 16px;
+}
+
+.table th,
+.table td {
+  padding: 14px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: left;
+}
+
+.tableHeadRow {
+  background: rgba(31, 38, 135, 0.4);
+  color: #b2ebf2;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.tableRow:hover {
+  background: rgba(129, 212, 250, 0.12);
+  transition: background 0.5s ease;
+}
+
+.editButton {
+  background: #81d4fa;
+  color: #08497e;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+.editButton:hover {
+  background: #4fc3f7;
+  color: #fff;
+}
+
+.delete {
+  background: #f28b82;
+  color: #6a1b1b;
+  border: none;
+  padding: 8px 16px;
+  margin-left: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+.delete:hover {
+  background: #d9534f;
+  color: #fff;
+}
+
+.view {
+  background: #64b5f6;
+  color: #0b3d91;
+  border: none;
+  padding: 8px 16px;
+  margin-left: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+.view:hover {
+  background: #2196f3;
+  color: #fff;
+}
